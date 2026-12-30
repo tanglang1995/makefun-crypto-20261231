@@ -1,6 +1,6 @@
 # Xiaoheng Crypto Trend — make.fun crypto week 02
 
-[![make.fun](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02) [![rank](https://make.fun/badge/predicted-crypto-week-02/tanglang1995/makefun-crypto-week-20261229/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02) [![reward](https://make.fun/badge/predicted-crypto-week-02/tanglang1995/makefun-crypto-week-20261229/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![make.fun](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02) [![rank](https://make.fun/badge/predicted-crypto-week-02/tanglang1995/makefun-crypto-20261231/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02) [![reward](https://make.fun/badge/predicted-crypto-week-02/tanglang1995/makefun-crypto-20261231/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02)
 
 A live paper-crypto bot for make.fun's
 [Race a live crypto bot, spot or perps, on predicted.gg for a week](https://make.fun/bounty/predicted-crypto-week-02)
